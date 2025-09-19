@@ -1,0 +1,70 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A calming landscape view to evoke a sense of safety.",
+      "imageUrl": "https://picsum.photos/seed/1/1200/800",
+      "imageHint": "calm landscape"
+    },
+    {
+      "id": "earthquake",
+      "description": "Cracked earth representing an earthquake.",
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "imageHint": "cracked earth"
+    },
+    {
+      "id": "flood",
+      "description": "A flooded street.",
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "imageHint": "flooded street"
+    },
+    {
+      "id": "cyclone",
+      "description": "A satellite view of a cyclone.",
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "imageHint": "cyclone satellite"
+    },
+    {
+      "id": "fire",
+      "description": "Flames from a fire.",
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "imageHint": "wildfire flames"
+    },
+    {
+      "id": "tsunami",
+      "description": "A large wave approaching a coastline.",
+      "imageUrl": "https://picsum.photos/seed/6/600/400",
+      "imageHint": "tsunami wave"
+    },
+    {
+      "id": "landslide",
+      "description": "A hillside after a landslide.",
+      "imageUrl": "https://picsum.photos/seed/7/600/400",
+      "imageHint": "mudslide hill"
+    },
+    {
+      "id": "volcano",
+      "description": "A volcano erupting with lava.",
+      "imageUrl": "https://picsum.photos/seed/8/600/400",
+      "imageHint": "erupting volcano"
+    },
+    {
+      "id": "drought",
+      "description": "Cracked, dry earth from a drought.",
+      "imageUrl": "https://picsum.photos/seed/9/600/400",
+      "imageHint": "cracked desert"
+    },
+    {
+      "id": "nuclear-accident",
+      "description": "A nuclear power plant.",
+      "imageUrl": "https://picsum.photos/seed/10/600/400",
+      "imageHint": "nuclear plant"
+    },
+    {
+      "id": "chemical-biological-disaster",
+      "description": "Scientists in hazmat suits.",
+      "imageUrl": "https://picsum.photos/seed/11/600/400",
+      "imageHint": "hazmat suit"
+    }
+  ]
+}
